@@ -1,0 +1,18 @@
+package com.wipro.collections.map;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Client {
+
+	public static void main(String[] args) {
+		Map<Integer, Product> product=new HashMap<>();
+		product.put(1, new Product(1, "laptop",(int) 45000.78, 10));
+		product.put(2, new Product(2,"mouse",350,10));
+		
+		productService.buyProduct(product, 1, 0);
+		System.out.println(product);
+
+	}
+
+}

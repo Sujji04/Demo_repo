@@ -1,0 +1,15 @@
+package com.wipro;
+
+public class Laptop {
+	
+	private String brand;
+	private int ram;
+	private double price;
+	private boolean available;
+
+	public static void main(String[] args) {
+		this.brand=brand;
+
+	}
+
+}

@@ -1,0 +1,16 @@
+package com.wipro.collections.list;
+
+import java.util.Stack;
+
+public class StackDemo {
+
+	public static void main(String[] args) {
+		Stack<String>browser=new Stack<>();
+		browser.add("google");
+		browser.add("netflix");
+		browser.add("hotstar");
+		
+		System.out.println(browser.peek());
+	}
+
+}

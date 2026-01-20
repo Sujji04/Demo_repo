@@ -1,0 +1,28 @@
+package com.wipro.collections.map;
+
+import java.util.Map;
+
+public class ProductService {
+	
+	
+	void byProduct(Map<Integer,Product> product,int productid,int quantity) {
+		if(!product.containsKey(productid)) {
+			System.out.println("product not found");
+			
+		}
+		if(quantity<=0) {
+			System.out.println("invalid quantity");
+		}
+		Product product2=product.get(productid);
+		if(quantity>product2.getQuantity()) {
+			System.out.println("not enough stock");
+		}
+		
+		System.out.println("you have successfully bought");
+		System.out.println("Name:"+product2.getName() +" "+quantity);
+	}
+	void addStock() {
+		
+	}
+
+}

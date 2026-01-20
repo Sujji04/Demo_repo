@@ -1,0 +1,7 @@
+package com.wipro.collections.map;
+
+public class Product {
+	private int id;
+	private String name;
+
+}

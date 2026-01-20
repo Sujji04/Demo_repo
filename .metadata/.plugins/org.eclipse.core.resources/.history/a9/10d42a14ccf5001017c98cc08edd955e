@@ -1,0 +1,16 @@
+package com.wipro.collections.map;
+
+import java.util.HashMap;
+
+public class MapDemo1 {
+
+	public static void main(String[] args) {
+		HashMap<Integer,String> hm=new HashMap<>();
+		hm.put(1, "sachin");
+		hm.put(2, "anil");
+		hm.put(1,"manas");		
+		hm.put(3, "anil");
+
+	}
+
+}

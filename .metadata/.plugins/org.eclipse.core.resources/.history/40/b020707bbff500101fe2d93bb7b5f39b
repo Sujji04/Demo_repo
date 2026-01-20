@@ -1,0 +1,17 @@
+package com.wipro.collections.list;
+
+import java.util.HashSet;
+
+public class SetDemo1 {
+
+	public static void main(String[] args) {
+		HashSet<String> names=new HashSet<String>();
+		names.add("sachin");
+		names.add("sachin");
+		System.out.println("elements are:"+names);
+		System.out.println("size:"+names.size());
+		
+
+	}
+
+}

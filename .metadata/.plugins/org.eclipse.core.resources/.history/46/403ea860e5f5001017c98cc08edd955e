@@ -1,0 +1,13 @@
+package com.wipro.collections.map;
+
+public class ProductService {
+	
+	
+	void byProduct() {
+		
+	}
+	void addStock() {
+		
+	}
+
+}
